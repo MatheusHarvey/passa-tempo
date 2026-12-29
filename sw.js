@@ -1,6 +1,6 @@
 // Guarda o jogo no aparelho para abrir sem internet.
 // Ao publicar uma versão nova, mude o número abaixo para os aparelhos baixarem de novo.
-const VERSAO = 'passa-tempo-1';
+const VERSAO = 'passa-tempo-2';
 const ARQUIVOS = ['./', './index.html', './manifest.webmanifest', './icone-192.png', './icone-512.png', './icone-mascara-512.png', './apple-touch-icon.png', './favicon.png'];
 
 self.addEventListener('install', e => {
